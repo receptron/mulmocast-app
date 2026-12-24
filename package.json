@@ -71,7 +71,7 @@
     "eslint-plugin-check-file": "^3.3.2",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-prettier": "^5.5.7",
-    "eslint-plugin-sonarjs": "^4.2.2",
+    "eslint-plugin-sonarjs": "4.2.2",
     "eslint-plugin-vue": "^10.14.0",
     "globals": "^17.15.1",
     "jsonc-eslint-parser": "^3.3.2",
@@ -93,7 +93,6 @@
     "dompurify": "^3.4.9",
     "fast-xml-parser": "^5.10.1",
     "yauzl": "^3.2.1",
-    "minimatch": "^11.0.10",
     "tar": "^7.5.24",
     "tmp": "^0.2.7",
     "unicorn-magic": "0.2.0"
