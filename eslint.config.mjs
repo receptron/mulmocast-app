@@ -90,10 +90,13 @@ export default [
     settings: {
       'vue-i18n': {
         localeDir: [
-          '.i18n-cache/*.{json}',
+          '.i18n-cache/*.json',
         ],
         messageSyntaxVersion: '^11.0.0',
       },
+    },
+    rules: {
+      "@intlify/vue-i18n/no-missing-keys": "error",
     },
   },
   {
