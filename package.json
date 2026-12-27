@@ -95,7 +95,10 @@
     "yauzl": "^3.2.1",
     "tar": "^7.5.24",
     "tmp": "^0.2.7",
-    "unicorn-magic": "0.2.0"
+    "unicorn-magic": "0.2.0",
+    "**/readdir-glob/minimatch": "^11.0.8",
+    "**/eslint-plugin-sonarjs/minimatch": "^11.0.8",
+    "**/@intlify/eslint-plugin-vue-i18n/glob": "^14.0.6"
   },
   "dependencies": {
     "@elevenlabs/elevenlabs-js": "^2.79.0",
