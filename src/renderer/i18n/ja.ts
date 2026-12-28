@@ -244,7 +244,6 @@ const lang = {
       },
       replicate: {
         name: "Replicate",
-        speechName: "Replicate",
       },
       alertTemplate: "設定画面で{thing}を設定してください",
     },

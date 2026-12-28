@@ -486,7 +486,6 @@ const lang = {
         beatNumber: "Beat {number}",
         noText: "(no text)",
       },
-      voice_over: "Voice Over",
       text: {
         tabLabel: "Text",
         mode: "Text Mode",
