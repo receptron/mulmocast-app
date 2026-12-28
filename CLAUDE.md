@@ -4,7 +4,7 @@ This document provides a high-level overview of the MulmoCast application archit
 
 ## Overview
 
-MulmoCast is an Electron + Vue.js application for creating multimedia presentations using the MulmoCast framework. It provides a visual editor for creating presentation "beats" (slides) with AI-generated content including images, audio, and video. The app features a modern UI built with Tailwind CSS v4, Radix Vue components, and supports internationalization.
+MulmoCast is an Electron + Vue.js application for creating multimedia presentations using the MulmoCast framework. It provides a visual editor for creating presentation "beats" (slides) with AI-generated content including images, audio, and video. The app features a modern UI built with Tailwind CSS v4, Reka UI components, and supports internationalization.
 
 ## Key Architecture Components
 
@@ -20,7 +20,7 @@ The application follows Electron's multi-process architecture:
 
 - **Renderer Process** (`src/renderer/`)
   - Vue.js application with TypeScript
-  - Modern UI with Tailwind CSS v4 and Radix Vue components
+  - Modern UI with Tailwind CSS v4 and Reka UI components
   - Monaco Editor for JSON/YAML editing
   - Vue I18n for internationalization (English/Japanese)
   - Communicates with main process via IPC
@@ -170,7 +170,7 @@ export class SecureKeyStore {
 - Framework: Electron Forge with Vite
 - Frontend: Vue 3 with TypeScript and Composition API
 - Styling: Tailwind CSS v4 with CSS v4 features
-- UI Components: Radix Vue / Reka UI component library
+- UI Components: Reka UI component library
 - Editor: Monaco Editor with JSON/YAML syntax support
 - State: Pinia store with reactive state management
 - Validation: Zod schemas for runtime type safety
@@ -331,7 +331,7 @@ emit("update", newValue);
 - `src/renderer/`: Vue.js renderer application
   - `pages/`: Vue route components (dashboard, project, settings)
   - `components/`: Reusable Vue components
-  - `components/ui/`: Radix Vue UI component library
+  - `components/ui/`: Reka UI UI component library
   - `store/`: Pinia state management stores
   - `i18n/`: Internationalization files
   - `lib/`: Utility functions and helpers
