@@ -13,6 +13,7 @@ import path from "node:path";
 import packageJSON from "./package.json";
 import { resolveTargetAndVersion } from "./src/shared/version";
 import { loadBranding, getExecutableName } from "./scripts/branding";
+import { copyBundledChromium } from "./scripts/bundled-chromium";
 
 const gitBranch = process.env.BRANCH_NAME || execSync("git rev-parse --abbrev-ref HEAD").toString().trim();
 console.log(`gitBranch: ${gitBranch}`);
@@ -45,7 +46,6 @@ const config: ForgeConfig = {
       "node_modules/mulmocast/assets",
       "node_modules/mulmocast/scripts",
       "node_modules/mulmocast-vision/html",
-      "chromium",
     ],
     win32metadata: {
       FileDescription: brandDisplayName,
@@ -61,6 +61,7 @@ const config: ForgeConfig = {
           hardenedRuntime: true,
           entitlements: "entitlements.plist",
           entitlementsInherit: "entitlements.plist",
+          continueOnError: false,
         } as any)
       : undefined,
     osxNotarize:
@@ -73,6 +74,12 @@ const config: ForgeConfig = {
         : undefined,
   },
   rebuildConfig: {},
+  hooks: {
+    packageAfterCopy: async (_forgeConfig, buildPath) => {
+      const appResourcesDir = path.dirname(buildPath);
+      await copyBundledChromium(__dirname, appResourcesDir);
+    },
+  },
   makers: [
     new MakerSquirrel({
       setupIcon: path.resolve(__dirname, "images/mulmocast_icon.ico"),
