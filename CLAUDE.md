@@ -331,7 +331,7 @@ emit("update", newValue);
 - `src/renderer/`: Vue.js renderer application
   - `pages/`: Vue route components (dashboard, project, settings)
   - `components/`: Reusable Vue components
-  - `components/ui/`: Reka UI UI component library
+  - `components/ui/`: Reka UI component library
   - `store/`: Pinia state management stores
   - `i18n/`: Internationalization files
   - `lib/`: Utility functions and helpers
