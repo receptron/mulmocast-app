@@ -128,7 +128,7 @@
     "exa-js": "^2.29.0",
     "ffmpeg-ffprobe-static": "^6.1.2-rc.1",
     "graphai": "^2.0.18",
-    "marked": "^18.4.0",
+    "marked": "14.0.0",
     "monaco-editor": "^0.55.1",
     "monaco-yaml": "^5.5.1",
     "mulmocast": "^2.25.0",
