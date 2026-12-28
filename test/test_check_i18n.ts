@@ -410,19 +410,15 @@ test("formatMissingKey: preserves special characters", () => {
 
 // Integration tests for actual translation files
 test("Integration: en and ja main files have matching keys", () => {
-  // This test ensures the main files can be loaded
-  // and their structure is compatible with the check-i18n script
-  assert.ok(en, "en translations should be loaded");
-  assert.ok(ja, "ja translations should be loaded");
-  assert.ok(typeof en === "object", "en should be an object");
-  assert.ok(typeof ja === "object", "ja should be an object");
+  const missingKeys = findMissingKeys(collectKeysWithValues(en), collectKeysWithValues(ja));
+
+  assert.deepStrictEqual(missingKeys.map(formatMissingKey), []);
 });
 
 test("Integration: en_notify and ja_notify files have matching keys", () => {
-  assert.ok(en_notify, "en_notify translations should be loaded");
-  assert.ok(ja_notify, "ja_notify translations should be loaded");
-  assert.ok(typeof en_notify === "object", "en_notify should be an object");
-  assert.ok(typeof ja_notify === "object", "ja_notify should be an object");
+  const missingKeys = findMissingKeys(collectKeysWithValues(en_notify), collectKeysWithValues(ja_notify));
+
+  assert.deepStrictEqual(missingKeys.map(formatMissingKey), []);
 });
 
 test("Integration: notify files are properly structured", () => {
