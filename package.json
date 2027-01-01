@@ -101,7 +101,9 @@
     "**/@electron/rebuild/node-gyp": "^13.2.0",
     "**/readdir-glob/minimatch": "^11.0.8",
     "**/eslint-plugin-sonarjs/minimatch": "^11.0.8",
-    "**/@intlify/eslint-plugin-vue-i18n/glob": "^14.0.6"
+    "**/@intlify/eslint-plugin-vue-i18n/glob": "^15.0.21",
+    "**/@electron/packager/@electron/asar/glob": "^15.0.21",
+    "**/@electron/universal/@electron/asar/glob": "^15.0.21"
   },
   "dependencies": {
     "@elevenlabs/elevenlabs-js": "^2.79.0",
