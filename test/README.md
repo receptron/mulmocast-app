@@ -24,7 +24,7 @@
 **使用方法:**
 ```bash
 # TypeScriptファイルを直接実行
-npx ts-node test/automated_serial_generation_e2e_test.ts
+npx tsx test/automated_serial_generation_e2e_test.ts
 ```
 
 ### `manual_`

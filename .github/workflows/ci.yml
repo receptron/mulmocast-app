@@ -91,7 +91,7 @@ jobs:
         env:
           PUPPETEER_SKIP_DOWNLOAD: true
         run: yarn install --frozen-lockfile
-      - run: xvfb-run -a --server-args="-screen 0 1024x768x24" npx ts-node test/automated_serial_generation_e2e_test.ts
+      - run: xvfb-run -a --server-args="-screen 0 1024x768x24" npx tsx test/automated_serial_generation_e2e_test.ts
         if: false 
         env:
           CI: true
