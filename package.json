@@ -83,7 +83,6 @@
     "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.5",
-    "ts-node": "^10.9.2",
     "tsx": "^4.23.16",
     "typescript": "~6.0.3",
     "utf-8-validate": "^6.2.0",
